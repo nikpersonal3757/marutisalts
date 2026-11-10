@@ -9,7 +9,7 @@ export default function ContactPage() {
             Let&apos;s talk<br className="hidden lg:block" /> salt.
           </h1>
           <p className="text-xl text-text/70 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            Reach out to us for premium Black Salt and Rock Salt. We are ready to assist with bulk orders, export inquiries, and general questions.
+            Reach out to us for premium Black Salt, Rock Salt, and Industrial Salt. We are ready to assist with bulk orders, export inquiries, and general questions.
           </p>
         </div>
 
@@ -25,7 +25,7 @@ export default function ContactPage() {
               <div>
                 <p className="text-lg md:text-xl text-text/80 leading-relaxed font-light">
                   <span className="font-medium text-text block mb-1">Maruti Trades</span>
-                  Plot No. 124 & 125, Food Processing Park<br />
+                  Plot No. 125, Food Processing Park<br />
                   Jaggakhedi Industrial Area<br />
                   Mandsaur, Madhya Pradesh - 458001<br />
                   India

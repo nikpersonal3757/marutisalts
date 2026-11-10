@@ -17,7 +17,7 @@ export default function Footer() {
             Born from Earth. Refined by Time.
           </p>
           <address className="text-bg/60 text-sm leading-relaxed not-italic">
-            Plot No. 124 & 125, Food Processing Park<br />
+            Plot No. 125, Food Processing Park<br />
             Jaggakhedi Industrial Area<br />
             Mandsaur, Madhya Pradesh - 458001<br />
             India
@@ -28,9 +28,9 @@ export default function Footer() {
           <h4 className="font-display text-lg mb-6 text-white">Products</h4>
           <ul className="space-y-4 text-sm text-bg/70">
             <li><Link href="/products" className="hover:text-accent transition-colors">Black Salt (Kala Namak)</Link></li>
-            <li><Link href="/products" className="hover:text-accent transition-colors">Rock Salt (Sendha Namak)</Link></li>
-            <li><Link href="/products" className="hover:text-accent transition-colors">Export Grade</Link></li>
-            <li><Link href="/products" className="hover:text-accent transition-colors">Bulk Orders</Link></li>
+            <li><Link href="/products" className="hover:text-accent transition-colors">Rock Salt (Senda Namak)</Link></li>
+            <li><Link href="/products" className="hover:text-accent transition-colors">Industrial Salt</Link></li>
+            <li><Link href="/contact" className="hover:text-accent transition-colors">Bulk & Export Inquiries</Link></li>
           </ul>
         </div>
 
@@ -38,9 +38,8 @@ export default function Footer() {
           <h4 className="font-display text-lg mb-6 text-white">Company</h4>
           <ul className="space-y-4 text-sm text-bg/70">
             <li><Link href="/about" className="hover:text-accent transition-colors">About Us</Link></li>
-            <li><Link href="/team" className="hover:text-accent transition-colors">Team</Link></li>
             <li><Link href="/quality" className="hover:text-accent transition-colors">Process & Quality</Link></li>
-            <li><Link href="/quality" className="hover:text-accent transition-colors">Certifications</Link></li>
+            <li><Link href="/certifications" className="hover:text-accent transition-colors">Certifications & Lab Reports</Link></li>
           </ul>
         </div>
 
