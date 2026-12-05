@@ -47,7 +47,7 @@ export default function Footer() {
           <h4 className="font-display text-lg mb-6 text-white">Contact</h4>
           <ul className="space-y-4 text-sm text-bg/70">
             <li>marutitradersmandsaur@gmail.com</li>
-            <li>+91 9479366658</li>
+            <li>+91 7869211844</li>
             <li><Link href="/contact" className="hover:text-accent transition-colors">Request a Quote</Link></li>
           </ul>
         </div>

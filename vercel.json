@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "marutisalts.com"
+        }
+      ],
+      "destination": "https://www.marutisalts.com/$1",
+      "statusCode": 301
+    }
+  ]
+}

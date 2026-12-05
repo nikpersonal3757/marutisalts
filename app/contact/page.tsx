@@ -41,12 +41,12 @@ export default function ContactPage() {
                 </div>
                 <div className="text-text/80 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
                   <span className="font-medium text-text w-16">Phone:</span>
-                  <a href="tel:+919479366658" className="hover:text-accent transition-colors">+91 9479366658</a>
+                  <a href="tel:+917869211844" className="hover:text-accent transition-colors">+91 7869211844</a>
                 </div>
               </div>
 
               <div className="pt-4">
-                <a href="https://wa.me/919479366658" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-mineral text-bg px-8 py-4 uppercase tracking-widest text-sm hover:bg-accent transition-colors w-full text-center font-medium">
+                <a href="https://wa.me/917869211844" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-mineral text-bg px-8 py-4 uppercase tracking-widest text-sm hover:bg-accent transition-colors w-full text-center font-medium">
                   Chat on WhatsApp
                 </a>
               </div>

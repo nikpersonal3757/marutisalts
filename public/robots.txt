@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marutisalts.com/sitemap.xml
+Sitemap: https://www.marutisalts.com/sitemap.xml

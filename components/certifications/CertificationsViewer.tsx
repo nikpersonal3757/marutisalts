@@ -416,7 +416,7 @@ export default function CertificationsViewer() {
             </a>
 
             <a
-              href="https://wa.me/919479366658?text=Hello%20Pawan%20ji%2C%20I%20am%20inquiring%20about%20Maruti%20Salts%20regulatory%20certifications%20and%20batch%20COA."
+              href="https://wa.me/917869211844?text=Hello%20Pawan%20ji%2C%20I%20am%20inquiring%20about%20Maruti%20Salts%20regulatory%20certifications%20and%20batch%20COA."
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3.5 rounded-lg border border-bg/30 text-bg hover:bg-bg/10 uppercase tracking-wider text-xs font-semibold transition-colors flex items-center gap-2"

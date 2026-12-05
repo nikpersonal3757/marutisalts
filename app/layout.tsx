@@ -19,13 +19,13 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://marutisalts.com"),
+  metadataBase: new URL("https://www.marutisalts.com"),
   title: "Maruti Salts | Born from Earth. Refined by Time.",
   description: "India's finest Black Salt & Rock Salt manufacturer. Pure, unrefined, and rich in 84+ trace minerals.",
   openGraph: {
     title: "Maruti Salts | Born from Earth. Refined by Time.",
     description: "India's finest Black Salt & Rock Salt manufacturer.",
-    url: "https://marutisalts.com",
+    url: "https://www.marutisalts.com",
     siteName: "Maruti Salts",
     locale: "en_US",
     type: "website",
@@ -52,7 +52,32 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${cormorant.variable} ${dmSans.variable}`}>
+      <head>
+        {/* Google Tag Manager */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-M9XNFHMM"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+        {/* End Google Tag Manager */}
+      </head>
       <body className="font-sans antialiased text-text bg-bg selection:bg-accent selection:text-white">
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-M9XNFHMM"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+        {/* End Google Tag Manager (noscript) */}
         <LenisProvider>
           <Navbar />
           <main>{children}</main>

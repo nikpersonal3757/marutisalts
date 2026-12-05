@@ -308,7 +308,7 @@ export default function ProductCatalog() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {filteredVarieties.map((item) => {
             const whatsappMsg = `Hello Pawan ji, I am interested in inquiring about ${item.name} from Maruti Salts.`;
-            const whatsappUrl = `https://wa.me/919479366658?text=${encodeURIComponent(whatsappMsg)}`;
+            const whatsappUrl = `https://wa.me/917869211844?text=${encodeURIComponent(whatsappMsg)}`;
 
             return (
               <div
@@ -439,7 +439,7 @@ export default function ProductCatalog() {
             </Link>
             
             <a
-              href="https://wa.me/919479366658?text=Hello%20Pawan%20ji%2C%20I%20am%20interested%20in%20bulk%20supply%20and%20custom%20mesh%20salt%20grades."
+              href="https://wa.me/917869211844?text=Hello%20Pawan%20ji%2C%20I%20am%20interested%20in%20bulk%20supply%20and%20custom%20mesh%20salt%20grades."
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3.5 rounded-lg border border-bg/30 text-bg hover:bg-bg/10 uppercase tracking-wider text-xs font-semibold transition-colors flex items-center gap-2"

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function RockSaltPowderPage() {
-  const whatsappUrl = `https://wa.me/919479366658?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/917869211844?text=${encodeURIComponent(
     "Hello Pawan ji, I am interested in inquiring about MT Gold Rock Salt Powder from Maruti Salts."
   )}`;
 
@@ -222,8 +222,8 @@ export default function RockSaltPowderPage() {
 
               <div className="pt-2 text-center text-xs text-bg/60">
                 <span>Phone: </span>
-                <a href="tel:+919479366658" className="hover:text-accent font-medium text-bg/90 transition-colors">
-                  +91 9479366658
+                <a href="tel:+917869211844" className="hover:text-accent font-medium text-bg/90 transition-colors">
+                  +91 7869211844
                 </a>
               </div>
             </div>
